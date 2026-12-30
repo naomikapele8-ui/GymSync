@@ -6,7 +6,7 @@ import { createEnvPath } from "../utils/createEnvPath.js";
 
 
 
-dotenv.config({
+dotenv.config({  
     path: createEnvPath()
 });
 
